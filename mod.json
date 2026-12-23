@@ -1,0 +1,41 @@
+{
+  "geode": "6.1.0",
+  "gd": {
+    "android": "2.2091",
+    "win": "2.2091"
+  },
+  "id": "fake_cheat_indicator",
+  "name": "Fake Cheat Indicator",
+  "version": "1.0.0",
+  "developer": "nord",
+  "description": "Shows a green 'Cheats Disabled' indicator to prank your friends.",
+  "settings": {
+    "enabled": {
+      "type": "bool",
+      "name": "Enable Indicator",
+      "default": true
+    },
+    "opacity": {
+      "type": "int",
+      "name": "Opacity %",
+      "default": 80,
+      "min": 0,
+      "max": 100,
+      "control": {
+        "slider": true,
+        "slider-step": 5
+      }
+    },
+    "size": {
+      "type": "float",
+      "name": "Size Scale",
+      "default": 1.0,
+      "min": 0.5,
+      "max": 2.0,
+      "control": {
+        "slider": true,
+        "slider-step": 0.1
+      }
+    }
+  }
+}
